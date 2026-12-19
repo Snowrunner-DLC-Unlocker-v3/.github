@@ -1,13 +1,13 @@
 # SnowRunner DLC Unlocker
 
-A lightweight, all-in-one **SnowRunner DLC Unlocker ** for scanning, detecting, and unlocking Snowrunner DLCs, Designed for both Steam and Epic Games Store installations.
+A lightweight, all-in-one DLC Unlocker for scanning, detecting, and unlocking Snowrunner DLCs, Designed for both Steam and Epic Games Store installations.
 
 ---
 
 ## Latest Release
 
 - **Version:** 5.0.0.5
-- **Download:** [Get the Latest Release]()
+- **Download:** [Get the Latest Release](https://github.com/Snowrunner-DLC-Unlocker-v3/.github/releases)
 
 ---
 
